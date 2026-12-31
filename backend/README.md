@@ -24,7 +24,7 @@ cp .env.example .env
 Seed database (development)
 
 bash
-npm run seed
+npm run seed:dev
 Start development server
 
 bash
